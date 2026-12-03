@@ -1,0 +1,129 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>6/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Sep 05 01:20:24 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>17 seconds (17912 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td>sanity </td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testcases.appointment_testcase.verifyPlaceholderNameOfTexboxIfTextboxIsEnabled()'><b>verifyPlaceholderNameOfTexboxIfTextboxIsEnabled</b><br>Test class: testcases.appointment_testcase<br>Test method: On the Appointment module's New Visit Page,
+user must be on buttom of the page.
+Then click on  "Care of Person" textbox and
+get the placeholder name of the "Care of Person" textbox.
+Then Verify the placeholder name is "Care Taker Person"</td>
+<td></td>
+<td>0</td>
+<td>testcases.appointment_testcase@2187fff7</td></tr>
+<tr>
+<td title='testcases.appointment_testcase.verifyAppointmentModuleIsPresent()'><b>verifyAppointmentModuleIsPresent</b><br>Test class: testcases.appointment_testcase<br>Test method: * Verify that Appointment module is present or not ?
+* While trying to navigate to the Appointment Module,
+it popups the "Select Counter" Page 
+* Verify the "Select Counter" Page Name</td>
+<td></td>
+<td>1</td>
+<td>testcases.appointment_testcase@2187fff7</td></tr>
+<tr>
+<td title='testcases.appointment_testcase.scrollToBottomVerifyFieldAndHighlight()'><b>scrollToBottomVerifyFieldAndHighlight</b><br>Test class: testcases.appointment_testcase<br>Test method: On the Appointment module's New Visit Page,
+scroll to the buttom of the page.
+Then highlight the "Care of Person Contact" textbox as Blue color</td>
+<td></td>
+<td>0</td>
+<td>testcases.appointment_testcase@2187fff7</td></tr>
+<tr>
+<td title='testcases.appointment_testcase.verifyErrorMessage()'><b>verifyErrorMessage</b><br>Test class: testcases.appointment_testcase<br>Test method: On the Appointment module's "New Visit" page,
+validate the error message in "Patient Information" form's  lastname textfield
+after clicking on "Print Invoice" Button
+without filling any information in the form.</td>
+<td></td>
+<td>1</td>
+<td>testcases.appointment_testcase@2187fff7</td></tr>
+<tr>
+<td title='testcases.appointment_testcase.verifyTitleAndURLOfTheHomePage()'><b>verifyTitleAndURLOfTheHomePage</b><br>Test class: testcases.appointment_testcase<br>Test method: * Navigate to the URL.
+* Retrieve Title and URL of the current page.
+* Verify Title & URL: Check if the title  & URL matches the expected title.</td>
+<td></td>
+<td>3</td>
+<td>testcases.appointment_testcase@2187fff7</td></tr>
+<tr>
+<td title='testcases.appointment_testcase.verifyButtonAndTextIsPresent()'><b>verifyButtonAndTextIsPresent</b><br>Test class: testcases.appointment_testcase<br>Test method: On the Appointment module's "New Visit" Page,
+Verify the  "New Patient" Button is present or not ?
+If "New Patient" button is present, 
+then click on it.
+If it clicking on "New Patient" button,
+then verify the "Patient Information" text is present or not ?</td>
+<td></td>
+<td>1</td>
+<td>testcases.appointment_testcase@2187fff7</td></tr>
+</table><p>
+</body>
+</html>

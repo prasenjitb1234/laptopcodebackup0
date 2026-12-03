@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\prase\Downloads\cucumber all try\Yaksha-VM-Java-Cucumber-UrbanLadder-Automation-L1-Selenium_Excel-Template"/>
+			<item value="C:\Users\prase\Downloads\cucumber all try\VM-Java-UrbanLadder-Automation-L1-Solution"/>
+			<item value="C:\Users\prase\Downloads\cucumber all try\VM-Java-Cucumber-UrbanLadder-Automation-L1-Selenium_Excel-Solution"/>
+			<item value="C:\Users\prase\Downloads\cucumber all try\VM-Java-Cucumber-Selenium-HA-Verification--PL1-10TCs-Template"/>
+			<item value="C:\Users\prase\Downloads\cucumber all try\HA-VerificationModule-Java-Cucumber-PL1-Mock-5TCs-Solution"/>
+			<item value="C:\Users\prase\Downloads\cucumber all try\VM-Java-Cucumber-Selenium-HA-Verification--PL1-10TCs-Solution"/>
+			<item value="C:\Users\prase\Downloads\cucumber all try\HA-VerificationModule-Java-Cucumber-PL1-Mock-5TCs-Template"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

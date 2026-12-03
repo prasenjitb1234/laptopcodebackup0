@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-15T00:02:35 IST" name="Suite" finished-at="2025-09-15T00:04:26 IST" duration-ms="111380">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner1@36b4091c]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-09-15T00:02:35 IST" name="Cucumber Test Runner 1" finished-at="2025-09-15T00:04:26 IST" duration-ms="111380">
+      <class name="runner.TestRunner1">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.TestRunner1@36b4091c]" started-at="2025-09-15T00:02:35 IST" name="setUpClass" finished-at="2025-09-15T00:02:35 IST" duration-ms="431" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@3d605657]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner1@36b4091c]" started-at="2025-09-15T00:02:35 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-15T00:02:59 IST" duration-ms="24166" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify to filter the records by Select active drop down from Requisition Status"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Verification Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner1@36b4091c]" started-at="2025-09-15T00:03:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-15T00:03:28 IST" duration-ms="23680" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify the presence of view button"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Verification Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner1@36b4091c]" started-at="2025-09-15T00:03:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-15T00:03:46 IST" duration-ms="14869" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Record Count Matches in Purchase Request"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Verification Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner1@36b4091c]" started-at="2025-09-15T00:03:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-15T00:04:03 IST" duration-ms="12482" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify scrolling of page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Verification Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner1@36b4091c]" started-at="2025-09-15T00:04:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-15T00:04:19 IST" duration-ms="12644" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify the required "Item" field in the Purchase Request section under the Inventory module."]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Verification Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.TestRunner1@36b4091c]" started-at="2025-09-15T00:04:23 IST" name="tearDownClass" finished-at="2025-09-15T00:04:26 IST" duration-ms="3352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.TestRunner1 -->
+    </test> <!-- Cucumber Test Runner 1 -->
+  </suite> <!-- Suite -->
+</testng-results>

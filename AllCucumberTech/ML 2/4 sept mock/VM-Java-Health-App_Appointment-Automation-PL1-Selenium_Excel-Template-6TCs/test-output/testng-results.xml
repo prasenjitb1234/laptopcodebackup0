@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-05T01:20:24 IST" name="Suite" finished-at="2025-09-05T01:20:42 IST" duration-ms="17912">
+    <groups>
+      <group name="sanity">
+        <method signature="appointment_testcase.verifyTitleAndURLOfTheHomePage()[pri:1, instance:testcases.appointment_testcase@2187fff7]" name="verifyTitleAndURLOfTheHomePage" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyAppointmentModuleIsPresent()[pri:2, instance:testcases.appointment_testcase@2187fff7]" name="verifyAppointmentModuleIsPresent" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyButtonAndTextIsPresent()[pri:3, instance:testcases.appointment_testcase@2187fff7]" name="verifyButtonAndTextIsPresent" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.scrollToBottomVerifyFieldAndHighlight()[pri:4, instance:testcases.appointment_testcase@2187fff7]" name="scrollToBottomVerifyFieldAndHighlight" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyPlaceholderNameOfTexboxIfTextboxIsEnabled()[pri:5, instance:testcases.appointment_testcase@2187fff7]" name="verifyPlaceholderNameOfTexboxIfTextboxIsEnabled" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyErrorMessage()[pri:6, instance:testcases.appointment_testcase@2187fff7]" name="verifyErrorMessage" class="testcases.appointment_testcase"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-09-05T01:20:24 IST" name="Test" finished-at="2025-09-05T01:20:42 IST" duration-ms="17912">
+      <class name="testcases.appointment_testcase">
+        <test-method is-config="true" signature="initBrowser(java.lang.String,java.lang.String)[pri:0, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:24 IST" name="initBrowser" finished-at="2025-09-05T01:20:30 IST" duration-ms="5866" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initBrowser -->
+        <test-method signature="verifyTitleAndURLOfTheHomePage()[pri:1, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:30 IST" name="verifyTitleAndURLOfTheHomePage" description="* Navigate to the URL.
+* Retrieve Title and URL of the current page.
+* Verify Title &amp; URL: Check if the title  &amp; URL matches the expected title." finished-at="2025-09-05T01:20:34 IST" duration-ms="3532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTitleAndURLOfTheHomePage -->
+        <test-method signature="verifyAppointmentModuleIsPresent()[pri:2, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:35 IST" name="verifyAppointmentModuleIsPresent" description="* Verify that Appointment module is present or not ?
+* While trying to navigate to the Appointment Module,
+it popups the &quot;Select Counter&quot; Page 
+* Verify the &quot;Select Counter&quot; Page Name" finished-at="2025-09-05T01:20:37 IST" duration-ms="1831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAppointmentModuleIsPresent -->
+        <test-method signature="verifyButtonAndTextIsPresent()[pri:3, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:37 IST" name="verifyButtonAndTextIsPresent" description="On the Appointment module&#039;s &quot;New Visit&quot; Page,
+Verify the  &quot;New Patient&quot; Button is present or not ?
+If &quot;New Patient&quot; button is present, 
+then click on it.
+If it clicking on &quot;New Patient&quot; button,
+then verify the &quot;Patient Information&quot; text is present or not ?" finished-at="2025-09-05T01:20:38 IST" duration-ms="1155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyButtonAndTextIsPresent -->
+        <test-method signature="scrollToBottomVerifyFieldAndHighlight()[pri:4, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:39 IST" name="scrollToBottomVerifyFieldAndHighlight" description="On the Appointment module&#039;s New Visit Page,
+scroll to the buttom of the page.
+Then highlight the &quot;Care of Person Contact&quot; textbox as Blue color" finished-at="2025-09-05T01:20:39 IST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scrollToBottomVerifyFieldAndHighlight -->
+        <test-method signature="verifyPlaceholderNameOfTexboxIfTextboxIsEnabled()[pri:5, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:39 IST" name="verifyPlaceholderNameOfTexboxIfTextboxIsEnabled" description="On the Appointment module&#039;s New Visit Page,
+user must be on buttom of the page.
+Then click on  &quot;Care of Person&quot; textbox and
+get the placeholder name of the &quot;Care of Person&quot; textbox.
+Then Verify the placeholder name is &quot;Care Taker Person&quot;" finished-at="2025-09-05T01:20:40 IST" duration-ms="836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPlaceholderNameOfTexboxIfTextboxIsEnabled -->
+        <test-method signature="verifyErrorMessage()[pri:6, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:40 IST" name="verifyErrorMessage" description="On the Appointment module&#039;s &quot;New Visit&quot; page,
+validate the error message in &quot;Patient Information&quot; form&#039;s  lastname textfield
+after clicking on &quot;Print Invoice&quot; Button
+without filling any information in the form." finished-at="2025-09-05T01:20:41 IST" duration-ms="1039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyErrorMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.appointment_testcase@2187fff7]" started-at="2025-09-05T01:20:42 IST" name="tearDown" finished-at="2025-09-05T01:20:42 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.appointment_testcase -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

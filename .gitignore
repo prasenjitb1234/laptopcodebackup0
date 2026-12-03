@@ -1,0 +1,14 @@
+**/.git/
+**/target/
+**/build/
+**/bin/
+**/.idea/
+**/.vscode/
+**/node_modules/
+**/.classpath
+**/.project
+**/.settings/
+**/*.log
+**/.env
+**/application.properties
+**/application.yml
